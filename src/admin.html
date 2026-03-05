@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Portfolio</title>
+</head>
+
+<body>
+    <div id="cursor-follower"></div>
+
+    <header class="site-header">
+        <div class="container fluid">
+            <a href="/" class="logo">Back to Site</a>
+        </div>
+    </header>
+
+    <main class="admin-main">
+        <div class="container">
+            <div class="admin-header">
+                <h1>Admin Dashboard</h1>
+                <p>Manage your portfolio items</p>
+            </div>
+
+            <div class="admin-grid">
+                <!-- Add New Form -->
+                <div class="admin-card">
+                    <h2>Add New Project</h2>
+                    <form id="add-project-form">
+                        <div class="form-group">
+                            <label>Project Title</label>
+                            <input type="text" id="p-title" placeholder="e.g. Neon Brand" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Category</label>
+                            <input type="text" id="p-category" placeholder="e.g. Web Design" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Year</label>
+                            <input type="text" id="p-year" value="2025">
+                        </div>
+                        <div class="form-group">
+                            <label>Image URL (Local or Remote)</label>
+                            <input type="text" id="p-image" placeholder="/src/assets/..."
+                                value="/src/assets/fintech.png">
+                        </div>
+                        <button type="submit" class="contact-btn small">Add Project</button>
+                    </form>
+                </div>
+
+                <!-- Existing List -->
+                <div class="admin-card">
+                    <h2>Existing Projects</h2>
+                    <ul id="project-list" class="project-list-manage">
+                        <!-- JS will populate this -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

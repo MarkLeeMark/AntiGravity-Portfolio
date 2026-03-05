@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | UI Designer</title>
+  <meta name="description" content="Portfolio of a UI Designer crafting digital experiences.">
+</head>
+
+<body>
+  <!-- Cursor Follower -->
+  <div id="cursor-follower"></div>
+
+  <header class="site-header">
+    <div class="container fluid">
+      <div class="logo">
+        <span class="first">Designer</span> <span class="last">Mark</span>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#work" class="nav-item">Work</a></li>
+          <li><a href="#about" class="nav-item">About</a></li>
+          <li><a href="#contact" class="nav-item">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container fluid">
+        <h1 class="hero-title reveal-text">
+          <span>Designing</span>
+          <span>Digital</span>
+          <span>Contexts.</span>
+        </h1>
+        <div class="hero-sub reveal-text delay-1">
+          <p>We build brands and experiences that define categories.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Grid -->
+    <section id="work" class="work-section">
+      <div class="container fluid">
+        <div class="work-grid">
+          <!-- Case Study 1 -->
+          <article class="work-item">
+            <a href="/src/project.html?title=Fintech%20Rebrand" class="work-link">
+              <div class="work-thumb">
+                <img src="/src/assets/fintech.png" alt="Fintech App Design" class="work-img">
+                <div class="work-overlay">
+                  <h3>Fintech Revolution</h3>
+                  <p>App Design</p>
+                </div>
+              </div>
+              <div class="work-info">
+                <h2>Fintech Rebrand</h2>
+                <span class="year">2024</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="work-item">
+            <a href="/src/project.html?title=Eco%20Awareness" class="work-link">
+              <div class="work-thumb">
+                <img src="/src/assets/eco.png" alt="Eco Web Platform" class="work-img">
+                <div class="work-overlay">
+                  <h3>Eco System</h3>
+                  <p>Web Platform</p>
+                </div>
+              </div>
+              <div class="work-info">
+                <h2>Eco Awareness</h2>
+                <span class="year">2023</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article class="work-item wide">
+            <a href="/src/project.html?title=Archive%2001" class="work-link">
+              <div class="work-thumb">
+                <img src="/src/assets/arch.png" alt="Architecture Brand Identity" class="work-img">
+                <div class="work-overlay">
+                  <h3>Modern Architecture</h3>
+                  <p>Brand Identity</p>
+                </div>
+              </div>
+              <div class="work-info">
+                <h2>Archive 01</h2>
+                <span class="year">2023</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Values -->
+    <section id="about" class="about-section">
+      <div class="container fluid">
+        <div class="about-grid">
+          <div class="about-label">Philosophy</div>
+          <div class="about-text">
+            <p class="large-text">Good design is apparent. Great design is transparent. We focus on the essential,
+              stripping away the noise to reveal the core message.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+      <div class="container fluid">
+        <div class="contact-content">
+          <h2>Let's create something<br>timeless together.</h2>
+          <a href="mailto:hello@example.com" class="contact-btn">Get in Touch</a>
+
+          <div class="footer-bottom">
+            <div class="socials">
+              <a href="#">Instagram</a>
+              <a href="#">LinkedIn</a>
+              <a href="#">Behance</a>
+            </div>
+            <div class="copyright">
+              &copy; 2025 Designer Mark. All Rights Reserved.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
